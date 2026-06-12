@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Mica's BBQ Grill & Seafood</title>
+  <link rel="stylesheet" href="style.css"/>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,700&family=Barlow:wght@300;400;500;600&family=Barlow+Condensed:wght@500;700&display=swap" rel="stylesheet"/>
+</head>
+<body>
+
+  <nav class="nav" id="nav">
+    <div class="nav-inner">
+      <a href="#home" class="nav-logo-link">
+        <img src="images/logo.jpg" alt="Mica's BBQ Grill & Seafood" class="nav-logo-img"/>
+      </a>
+
+      <ul class="nav-links">
+        <li><a href="#menu">Menu</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+
+      <a href="#reservations" class="nav-reserve">Reserve a Table</a>
+
+      <button class="hamburger" id="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <div class="mobile-menu" id="mobileMenu">
+    <button class="mobile-close" id="mobileClose">✕</button>
+    <img src="images/logo.jpg" alt="Mica's" class="mob-logo-img"/>
+    <ul>
+      <li><a href="#menu" class="mob-link">Menu</a></li>
+      <li><a href="#about" class="mob-link">About</a></li>
+      <li><a href="#gallery" class="mob-link">Gallery</a></li>
+      <li><a href="#contact" class="mob-link">Contact</a></li>
+      <li><a href="#reservations" class="mob-link mob-cta">Reserve a Table</a></li>
+    </ul>
+  </div>
+
+  <section class="hero" id="home">
+    <div class="hero-bg" style="background-image:url('images/hero-bg.jpg');"></div>
+    <div class="hero-overlay"></div>
+
+    <div class="hero-content">
+      <img src="images/logo.jpg" alt="Mica's BBQ Grill & Seafood" class="hero-logo"/>
+      <p class="hero-tag">🔥 Grilled. Fresh. Filipino. Open 24/7.</p>
+      <h1 class="hero-title">Mica's BBQ Grill<br/><em>&amp; Seafood</em></h1>
+      <p class="hero-desc">Authentic Filipino BBQ, fresh seafood, and Izakaya Japanese menu — served with heart in Surigao City.</p>
+      <div class="hero-btns">
+        <a href="#menu" class="btn btn-fire">See Our Menu</a>
+        <a href="#reservations" class="btn btn-ghost">Reserve a Table</a>
+      </div>
+    </div>
+
+    <div class="hero-badge">
+      <span class="hb-top">Open</span>
+      <strong class="hb-time">24/7</strong>
+      <span class="hb-bot">Always!</span>
+    </div>
+  </section>
+
+  <div class="ticker">
+    <div class="ticker-track">
+      <span>🍢 Pork BBQ · 🦐 Grilled Prawns · 🍣 Sushi & Maki Rolls · 🦑 Grilled Squid · 🥘 Sizzling Sisig · 🍜 Ramen · 🐟 Kinilaw · 🎉 Party Boat Available · 🍗 Chicken Inasal · </span>
+      <span>🍢 Pork BBQ · 🦐 Grilled Prawns · 🍣 Sushi & Maki Rolls · 🦑 Grilled Squid · 🥘 Sizzling Sisig · 🍜 Ramen · 🐟 Kinilaw · 🎉 Party Boat Available · 🍗 Chicken Inasal · </span>
+    </div>
+  </div>
+
+  <section class="why-us">
+    <div class="container">
+      <div class="why-grid">
+        <div class="why-card" data-reveal>
+          <div class="why-icon">🔥</div>
+          <h3>Live Fire Grilling</h3>
+          <p>Every skewer and fish is grilled with smoky, juicy, Filipino-style flavor.</p>
+        </div>
+        <div class="why-card" data-reveal>
+          <div class="why-icon">🎣</div>
+          <h3>Fresh Seafood</h3>
+          <p>Enjoy grilled fish, kinilaw, shrimp, squid, and seafood favorites.</p>
+        </div>
+        <div class="why-card" data-reveal>
+          <div class="why-icon">🍣</div>
+          <h3>Izakaya Menu</h3>
+          <p>Sushi, sashimi, ramen, maki rolls, tempura, and party boats.</p>
+        </div>
+        <div class="why-card" data-reveal>
+          <div class="why-icon">⏰</div>
+          <h3>Open 24/7</h3>
+          <p>Perfect for family meals, barkada nights, and late-night cravings.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="menu-section" id="menu">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-tag">What We Serve</p>
+        <h2 class="section-title">Our <em>Menu</em></h2>
+        <p class="section-sub">Filipino BBQ favorites plus Izakaya Japanese dishes.</p>
+      </div>
+
+      <div class="menu-tabs">
+        <button class="tab-btn active" data-tab="bbq">🍢 BBQ & Grills</button>
+        <button class="tab-btn" data-tab="seafood">🐟 Seafood</button>
+        <button class="tab-btn" data-tab="sizzling">🥘 Sizzling</button>
+        <button class="tab-btn" data-tab="soup">🍲 Soup</button>
+        <button class="tab-btn" data-tab="japanese">🍣 Izakaya</button>
+        <button class="tab-btn" data-tab="drinks">🥤 Drinks</button>
+      </div>
+
+      <div class="menu-panel active" id="tab-bbq">
+        <div class="menu-grid">
+          <div class="menu-item"><img src="images/hero-bg.jpg" class="menu-img"/><div class="menu-info"><div class="menu-top"><h4>Pork BBQ</h4><span class="price">₱50/stick</span></div><p>Classic charcoal-grilled pork skewer with Mica's special marinade.</p><span class="tag best">Bestseller</span></div></div>
+          <div class="menu-item"><div class="menu-info full"><div class="menu-top"><h4>Grilled Pork Belly</h4><span class="price">₱350</span></div><p>Thick-cut liempo grilled to perfection.</p></div></div>
+          <div class="menu-item"><div class="menu-info full"><div class="menu-top"><h4>Grilled Chicken</h4><span class="price">from ₱60</span></div><p>Paa ₱105 · Pecho ₱60 · Skin ₱60 · Tinae ₱20 · Atay ₱45.</p></div></div>
+          <div class="menu-item"><div class="menu-info full"><div class="menu-top"><h4>Fried Items</h4><span class="price">varies</span></div><p>Buttered Chicken · Lumpiang Shanghai · Calamares · Baked Scallops · Crispy Pata · Lechon Kawali.</p></div></div>
+        </div>
+      </div>
+
+      <div class="menu-panel" id="tab-seafood">
+        <div class="menu-grid">
+          <div class="menu-item"><img src="images/food8.jpg" class="menu-img"/><div class="menu-info"><div class="menu-top"><h4>Tuna Kinilaw</h4><span class="price">₱220</span></div><p>Fresh tuna with vinegar, ginger, onions, and chili.</p></div></div>
+          <div class="menu-item"><div class="menu-info full"><div class="menu-top"><h4>Sinuglaw</h4><span class="price">₱380</span></div><p>Kinilaw plus grilled pork. A local favorite.</p><span class="tag must">House Special</span></div></div>
+          <div class="menu-item"><div class="menu-info full"><div class="menu-top"><h4>Grilled Fish</h4><span class="price">S/M/L</span></div><p>Blue Marlin · Boras · Pompano · Tuna Panga · Bangus · Grilled Squid.</p></div></div>
+          <div class="menu-item"><div class="menu-info full"><div class="menu-top"><h4>Shrimp</h4><span class="price">₱380</span></div><p>Shrimp with Oyster Sauce or Garlic Butter Shrimp.</p></div></div>
+        </div>
+      </div>
+
+      <div class="menu-panel" id="tab-sizzling">
+        <div class="menu-grid">
+          <div class="menu-item"><div class="menu-info full"><div class="menu-top"><h4>Pork Sisig</h4><span class="price">₱220</span></div><p>Classic sizzling pork sisig served hot.</p><span class="tag best">Bestseller</span></div></div>
+          <div class="menu-item"><div class="menu-info full"><div class="menu-top"><h4>Tuna Sisig</h4><span class="price">₱220</span></div><p>Fresh tuna version of the sizzling favorite.</p></div></div>
+          <div class="menu-item"><div class="menu-info full"><div class="menu-top"><h4>Sizzling Beef</h4><span class="price">₱350</span></div><p>Tender beef strips with onions and peppers.</p></div></div>
+          <div class="menu-item"><div class="menu-info full"><div class="menu-top"><h4>Sizzling Mix Seafood</h4><span class="price">₱420</span></div><p>Seafood favorites served sizzling hot.</p></div></div>
+        </div>
+      </div>
+
+      <div class="menu-panel" id="tab-soup">
+        <div class="menu-grid">
+          <div class="menu-item"><div class="menu-info full"><div class="menu-top"><h4>Bulalo Large</h4><span class="price">₱470</span></div><p>Slow-cooked beef shank with rich broth.</p></div></div>
+          <div class="menu-item"><div class="menu-info full"><div class="menu-top"><h4>Tuna Tinola</h4><span class="price">₱220</span></div><p>Ginger soup with fresh tuna.</p></div></div>
+          <div class="menu-item"><div class="menu-info full"><div class="menu-top"><h4>Pork Sinigang</h4><span class="price">₱380</span></div><p>Classic sour tamarind pork soup.</p></div></div>
+          <div class="menu-item"><div class="menu-info full"><div class="menu-top"><h4>Noodles / Pansit</h4><span class="price">from ₱220</span></div><p>Bam-i · Pancit Guisado · Canton · Bihon · Sotanghon · Lomi.</p></div></div>
+        </div>
+      </div>
+
+      <div class="menu-panel" id="tab-japanese">
+        <div class="menu-grid">
+          <div class="menu-item"><img src="images/food1.jpg" class="menu-img"/><div class="menu-info"><div class="menu-top"><h4>Classic Maki Rolls</h4><span class="price">from ₱300</span></div><p>Spicy Tuna · Avocado · Mango · California · Tempura Maki.</p><span class="tag best">Bestseller</span></div></div>
+          <div class="menu-item"><img src="images/food2.jpg" class="menu-img"/><div class="menu-info"><div class="menu-top"><h4>Sashimi</h4><span class="price">from ₱280</span></div><p>Lapu-Lapu · Tuna · Salmon · Ebi · Ika · Kani · Assorted.</p></div></div>
+          <div class="menu-item"><img src="images/food7.jpg" class="menu-img"/><div class="menu-info"><div class="menu-top"><h4>Ebi Tempura</h4><span class="price">₱320</span></div><p>Crispy golden shrimp tempura.</p></div></div>
+          <div class="menu-item"><img src="images/food5.jpg" class="menu-img"/><div class="menu-info"><div class="menu-top"><h4>Party Boat</h4><span class="price">from ₱2,800</span></div><p>Small, medium, and large sushi party boats for celebrations.</p><span class="tag must">Must Try</span></div></div>
+        </div>
+      </div>
+
+      <div class="menu-panel" id="tab-drinks">
+        <div class="menu-grid">
+          <div class="menu-item"><div class="menu-info full"><div class="menu-top"><h4>Shakes</h4><span class="price">₱120–₱140</span></div><p>Banana · Avocado · Mango · Carrot · Pipino · Cookies & Cream.</p></div></div>
+          <div class="menu-item"><div class="menu-info full"><div class="menu-top"><h4>Juice Pitchers</h4><span class="price">₱180</span></div><p>Pineapple · Four Season · Ice Tea · Cucumber Lemonade.</p></div></div>
+          <div class="menu-item"><div class="menu-info full"><div class="menu-top"><h4>Softdrinks & Water</h4><span class="price">from ₱15</span></div><p>Coke · Mineral Water · Hot Lemon · Del Monte.</p></div></div>
+          <div class="menu-item"><div class="menu-info full"><div class="menu-top"><h4>Halo-Halo</h4><span class="price">₱150</span></div><p>Classic Filipino dessert with shaved ice and toppings.</p></div></div>
+        </div>
+      </div>
+
+      <div class="full-menu-section">
+        <h3>📋 View Full Physical Menu</h3>
+        <div class="menu-images">
+          <img src="images/menu1.jpg" alt="Mica's Full Menu" class="menu-full-img"/>
+          <img src="images/menu2.jpg" alt="Mica's Japanese Menu" class="menu-full-img"/>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="about-section" id="about">
+    <div class="about-img-col">
+      <img src="images/interior.jpg" alt="Mica's Restaurant Interior" class="about-img"/>
+      <div class="about-img-caption">Spacious dining hall for family gatherings, barkada nights, and events.</div>
+    </div>
+    <div class="about-text-col">
+      <p class="section-tag">Our Story</p>
+      <h2 class="section-title">More Than Just a <em>Restaurant</em></h2>
+      <p>Mica's BBQ Grill & Seafood serves Filipino grilled food, fresh seafood, sizzling plates, and Izakaya Japanese dishes under one roof.</p>
+      <p>We are open 24/7 and ready for regular dining, family celebrations, group meals, and party boat orders.</p>
+      <div class="about-stats">
+        <div class="astat"><strong class="astat-num" data-target="247">0</strong><span>hrs a week</span></div>
+        <div class="astat"><strong class="astat-num" data-target="2">0</strong><span>menus in one</span></div>
+        <div class="astat"><strong class="astat-num" data-target="100">0</strong><span>% fresh daily</span></div>
+      </div>
+      <a href="#reservations" class="btn btn-fire">Book Your Table</a>
+    </div>
+  </section>
+
+  <section class="gallery-section" id="gallery">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-tag">Food Gallery</p>
+        <h2 class="section-title">Fresh from <em>Our Kitchen</em></h2>
+      </div>
+
+      <div class="gal-grid">
+        <div class="gal-item tall"><img src="images/food2.jpg"/><span>🍱 Sashimi Boat</span></div>
+        <div class="gal-item"><img src="images/food1.jpg"/><span>🍣 Maki Roll</span></div>
+        <div class="gal-item"><img src="images/food3.jpg"/><span>🍣 Sushi Rolls</span></div>
+        <div class="gal-item"><img src="images/food4.jpg"/><span>🚤 Sushi Boat</span></div>
+        <div class="gal-item wide"><img src="images/boat-large.jpg"/><span>🎉 Party Boat</span></div>
+        <div class="gal-item"><img src="images/food7.jpg"/><span>🍤 Ebi Tempura</span></div>
+        <div class="gal-item"><img src="images/food6.jpg"/><span>🥟 Gyoza</span></div>
+        <div class="gal-item"><img src="images/food8.jpg"/><span>🐟 Tuna Sashimi</span></div>
+        <div class="gal-item tall"><img src="images/interior.jpg"/><span>🏠 Dining Hall</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="party-boat">
+    <div class="container">
+      <div class="section-header light">
+        <p class="section-tag">Available for All Occasions</p>
+        <h2 class="section-title white">Mica's Izakaya <em>Party Boat</em></h2>
+      </div>
+
+      <div class="boat-cards">
+        <div class="boat-card" data-reveal>
+          <div class="boat-header">🚤 Small Boat</div>
+          <div class="boat-price">₱2,800</div>
+          <ul class="boat-items">
+            <li>Ebi Tempura — 10 pcs</li>
+            <li>Gyoza — 10 pcs</li>
+            <li>California Maki — 1 Order</li>
+            <li>Kani Sushi — 8 pcs</li>
+            <li>Tuna Sashimi — 1 Order</li>
+          </ul>
+        </div>
+
+        <div class="boat-card featured" data-reveal>
+          <div class="boat-ribbon">Most Popular</div>
+          <div class="boat-header">🚢 Medium Boat</div>
+          <div class="boat-price">₱3,800</div>
+          <ul class="boat-items">
+            <li>Ebi Tempura — 10 pcs</li>
+            <li>Gyoza — 15 pcs</li>
+            <li>California Maki — 2 Orders</li>
+            <li>Mango Roll — 2 Orders</li>
+            <li>Whole Fish Sashimi — 1 pc</li>
+          </ul>
+        </div>
+
+        <div class="boat-card" data-reveal>
+          <div class="boat-header">🛳️ Large Boat</div>
+          <div class="boat-price">₱5,200</div>
+          <ul class="boat-items">
+            <li>Ebi Fry — 15 pcs</li>
+            <li>Tempura — 15 pcs</li>
+            <li>Gyoza — 20 pcs</li>
+            <li>Avocado Roll — 2 Orders</li>
+            <li>Whole Fish Sashimi — 1 pc</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="reservations" id="reservations">
+    <div class="res-left">
+      <p class="section-tag light">Online Booking</p>
+      <h2 class="section-title white">Reserve Your <em>Table</em></h2>
+      <p class="res-sub">Choose your date, time, number of guests, and dining type. This form can send the booking request directly to the manager email after setup.</p>
+
+      <div class="booking-steps">
+        <div><strong>1</strong><span>Fill out the form</span></div>
+        <div><strong>2</strong><span>Review your summary</span></div>
+        <div><strong>3</strong><span>Send to manager email</span></div>
+      </div>
+
+      <div class="res-details">
+        <div class="res-det"><span>⏰</span><div><strong>Hours</strong><span>Open 24/7</span></div></div>
+        <div class="res-det"><span>📍</span><div><strong>Location</strong><span>Km. 4, across CiTiMall, Brgy. Luna, Surigao City</span></div></div>
+        <div class="res-det"><span>📞</span><div><strong>Call / Text</strong><span>09190959908 / 09690319400</span></div></div>
+      </div>
+
+      <div class="booking-note">
+        <strong>Reminder:</strong> Online booking is not final until the manager confirms by email, call, or SMS.
+      </div>
+    </div>
+
+    <div class="res-right">
+      <form class="res-form booking-form" id="resForm" action="https://formsubmit.co/YOUR_MANAGER_EMAIL@gmail.com" method="POST">
+        <input type="hidden" name="_subject" value="New Restaurant Booking - Mica's BBQ Grill & Seafood">
+        <input type="hidden" name="_captcha" value="false">
+        <input type="hidden" name="_template" value="table">
+        <input type="hidden" name="_autoresponse" value="Thank you for booking with Mica's BBQ Grill & Seafood. Your reservation request was received. Please wait for the manager's confirmation by email, call, or SMS.">
+        <div class="form-row">
+          <div class="fg"><label>Full Name</label><input type="text" id="customerName" name="Customer Name" placeholder="Juan dela Cruz" required/></div>
+          <div class="fg"><label>Email Address</label><input type="email" id="customerEmail" name="email" placeholder="customer@email.com" required/><small>Needed for email confirmation</small></div>
+        </div>
+
+        <div class="fg"><label>Contact Number</label><input type="tel" id="customerPhone" name="Contact Number" placeholder="09XXXXXXXXX" pattern="09[0-9]{9}" maxlength="11" required/><small>Example: 09123456789</small></div>
+
+        <div class="form-row">
+          <div class="fg"><label>Date</label><input type="date" id="resDate" name="Reservation Date" required/></div>
+          <div class="fg"><label>Time</label><select id="resTime" name="Reservation Time" required><option value="">Select time</option><option>Breakfast - 7:00 AM</option><option>Lunch - 12:00 PM</option><option>Afternoon - 3:00 PM</option><option>Dinner - 6:00 PM</option><option>Prime Dinner - 7:30 PM</option><option>Late Night - 10:00 PM</option><option>Midnight - 12:00 AM</option></select></div>
+        </div>
+
+        <div class="form-row">
+          <div class="fg"><label>Guests</label><select id="guestCount" name="Number of Guests" required><option value="">How many?</option><option>1–2 pax</option><option>3–5 pax</option><option>6–10 pax</option><option>11–20 pax</option><option>21+ pax / Event</option></select></div>
+          <div class="fg"><label>Booking Type</label><select id="bookingType" name="Booking Type" required><option value="">Select type</option><option>Dine-in Table</option><option>Family Gathering</option><option>Birthday / Celebration</option><option>Party Boat Order</option><option>Company / Group Meal</option></select></div>
+        </div>
+
+        <div class="fg"><label>Preferred Area</label><select id="seatArea" name="Preferred Area"><option>No preference</option><option>Indoor dining</option><option>Outdoor / open area</option><option>Near entrance</option><option>Quiet area</option></select></div>
+        <div class="fg"><label>Special Request</label><textarea id="specialRequest" name="Special Request" rows="3" placeholder="Occasion, preferred seating, party boat size, food request..."></textarea></div>
+
+        <div class="booking-summary" id="bookingSummary">
+          <h4>Reservation Summary</h4>
+          <p>Please complete the form to preview your booking request.</p>
+        </div>
+
+        <div class="booking-actions">
+          <button type="submit" class="btn btn-fire btn-full">Send Booking to Manager Email 📩</button>
+          <button type="button" id="previewBooking" class="btn btn-ghost btn-full">Preview / SMS Backup</button>
+          <a href="tel:09190959908" class="btn btn-ghost btn-full call-btn">Call Restaurant</a>
+        </div>
+      </form>
+
+      <div class="res-success" id="resSuccess">
+        <div class="sflame">🔥</div>
+        <h3>Booking request ready!</h3>
+        <p id="successText">You may send this by SMS as backup, or use the email form after adding the manager email.</p>
+        <div class="success-actions">
+          <a id="smsLink" class="btn btn-fire btn-full" href="#">Send Reservation by SMS</a>
+          <button id="copyBooking" class="btn btn-ghost btn-full">Copy Booking Details</button>
+          <button id="newBooking" class="btn btn-ghost btn-full">Create Another Booking</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact-bar" id="contact">
+    <div class="container contact-grid">
+      <div class="cc"><h4>📍 Find Us</h4><p>Km. 4 across CiTiMall<br/>Barangay Luna, Surigao City</p></div>
+      <div class="cc"><h4>⏰ Hours</h4><p>Open <strong>24/7</strong><br/>Every day</p></div>
+      <div class="cc"><h4>📞 Contact</h4><p>09190959908<br/>09690319400</p></div>
+      <div class="cc"><h4>✨ Also Available</h4><p>Party Boat for All Occasions<br/>Car Rental Services</p></div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-left">
+        <img src="images/logo.jpg" alt="Mica's" class="footer-logo-img"/>
+        <div>
+          <div class="footer-name">Mica's BBQ Grill & Seafood</div>
+          <div class="footer-tagline">Open 24/7 · Surigao City</div>
+        </div>
+      </div>
+      <p class="footer-copy">© 2026 Mica's BBQ Grill & Seafood. All rights reserved.</p>
+    </div>
+  </footer>
+
+<script src="script.js"></script>
+</body>
+</html>
